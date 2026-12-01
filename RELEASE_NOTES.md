@@ -5,6 +5,10 @@
 - Release build no longer puts the tag name straight into a script, and the checkout step is pinned to a fixed commit
 - Added a .gitignore for build output and key/secret files
 
+**Mockup**
+
+![Sweep mockup](https://raw.githubusercontent.com/Blackout-78/Sweep/main/docs/mockups/windows.png)
+
 ## Earlier: v0.2.0 "Test Run"
 
 **Added**
